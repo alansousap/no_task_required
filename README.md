@@ -10,6 +10,7 @@
 - [Technologies Used](#-Technologies-Used)
 - [Requirements](#-Requirements)
 - [Installation and Running Locally](#-Installation-and-Running-Locally)
+- [Installation and Running with Docker (optional)](#Installation-and-Running-with-Docker-(optional))
 
 ---
 
@@ -104,6 +105,68 @@ flutter pub get
 ```
 
 ### 7. Run the Flutter application
+
+```bash
+flutter run -d chrome
+```
+
+---
+
+## 🚀 Installation and Running with Docker (optional)
+
+You can run the project back-end with Docker:
+
+### 1. Install Docker
+
+Click here to install the [Docker Desktop](https://docs.docker.com/get-docker/desktop/)
+
+
+### 2. Clone the repository
+
+Open a terminal on the folder you want do clone the repository
+
+```bash
+git clone https://github.com/alansousap/no_task_required.git
+cd no_task_required
+```
+
+### 3. Set the envirement variables
+
+Go to folder back:
+
+```bash
+cd back
+```
+
+Copy the example file:
+
+```bash
+cp .env.example .env
+```
+
+To run this project, you will need to add the followings variables:
+
+| Variable | Description | Example |
+| :---: | :---: | :---: |
+| `DATABASE_URL` | The path to the database file | `file:./database/[database_name].db`
+
+### 4. Run the docker compose
+
+Run the docker compose to create the container and run the application back-end:
+
+```bash
+docker compose up
+```
+
+### 5. Install dependencies from Front-End
+
+Open a new terminal to the folder `front` of the clone repository
+
+```bash
+flutter pub get
+```
+
+### 6. Run the Flutter application
 
 ```bash
 flutter run -d chrome

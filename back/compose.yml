@@ -1,0 +1,10 @@
+name: no_task_required_back
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: no_task_required_back:1.0
+    ports:
+      - "3000:3000"
