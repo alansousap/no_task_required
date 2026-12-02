@@ -10,7 +10,7 @@
 - [Technologies Used](#-Technologies-Used)
 - [Requirements](#-Requirements)
 - [Installation and Running Locally](#-Installation-and-Running-Locally)
-- [Installation and Running with Docker (optional)](#Installation-and-Running-with-Docker-(optional))
+- [Installation and Running with Docker (optional)](#-Installation-and-Running-with-Docker-(optional))
 
 ---
 
